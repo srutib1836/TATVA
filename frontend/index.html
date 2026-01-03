@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TATVA - Where Ancient Wisdom Meets Modern Minds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="../tatva-favicon.png?v=2026">
+</head>
+<body>
+    <div class="border-pattern"></div>
+    <div class="border-pattern bottom"></div>
+
+    <nav>
+        <div class="container">
+            <div>
+                <div class="logo">
+                    <img src="../tatva-logo.png" alt="TATVA Logo" width="80px" height="80px">
+                </div>
+                
+            </div>
+            <ul>
+                <li><a onclick="scrollToSection('home')">Home</a></li>
+                <li><a onclick="scrollToSection('events')">Events</a></li>
+                <li><a onclick="scrollToSection('leaderboard')">Leaderboard</a></li>
+                <li><a onclick="scrollToSection('register')">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>TATVA</h1>
+            <div class="sanskrit">तत्त्व</div>
+            <p class="tagline">Where Ancient Wisdom Meets Modern Minds</p>
+            <div class="description">
+                An intellectual platform designed to bridge timeless philosophy with contemporary student challenges—fostering ethics, self-awareness, resilience, and critical thinking.
+            </div>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('events')">Explore Events</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('register')">Register Now</button>
+            </div>
+        </div>
+    </section>
+    <div class="section-divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon">❖</span>
+        <span class="divider-line"></span>
+    </div>
+
+    <section id="events">
+        <h2 class="section-title">Our Flagship Events</h2>
+        <p class="section-subtitle">Step into the ultimate arena of thought and expression</p>
+
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="event-icon">🔥</div>
+                <h3 class="event-title">The Modern Monk</h3>
+                <p class="event-tagline">Reimagining Philosophies for Gen-Z</p>
+                <p class="event-description">
+                    A one-day inter-collegiate challenge where students "re-brand" Swami Vivekananda's teachings for the modern world. Teams solve present-day youth issues like stress or self-doubt using philosophy, expressed through digital creativity and performance.
+                </p>
+
+                <div class="event-details">
+                    <div class="detail-item"><strong>Team Size:</strong> 2-4 members</div>
+                    <div class="detail-item"><strong>Total Rounds:</strong> 3</div>
+                    <div class="detail-item"><strong>Duration:</strong> 1 Day</div>
+                </div>
+
+                <div class="rounds">
+                    <div class="round">
+                        <div class="round-title">Round 1: Digital Challenge</div>
+                        <div class="round-description">
+                            60 minutes to create a mini social media campaign (1 post + 1 short video) conveying a philosophical quote's message clearly and attractively.
+                        </div>
+                    </div>
+                    <div class="round">
+                        <div class="round-title">Round 2: Theatrical Showcase</div>
+                        <div class="round-description">
+                            Perform a 4-minute skit that connects a Gen-Z challenge (e.g., burnout, distraction) with Vivekananda's principles as the solution.
+                        </div>
+                    </div>
+                    <div class="round">
+                        <div class="round-title">Round 3: Live Q&A Finale</div>
+                        <div class="round-description">
+                            Face a press-style questioning round—defending your interpretation with confidence, clarity, and practical relevance.
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" style="margin-top: 2rem; width: 100%;" onclick="openRegistration('modern-monk')">Register for Modern Monk</button>
+            </div>
+
+            <div class="event-card">
+                <div class="event-icon">🔍</div>
+                <h3 class="event-title">Anveshana</h3>
+                <p class="event-tagline">The Inquiry</p>
+                <p class="event-description">
+                    An ethics-based investigative journalism contest where teams analyze fictional case files inspired by Indian philosophy. They uncover the moral dilemma, interpret clues from texts like the Gita or Upanishads, and present a human-centered ethical verdict.
+                </p>
+
+                <div class="event-details">
+                    <div class="detail-item"><strong>Team Size:</strong> 2-4 members</div>
+                    <div class="detail-item"><strong>Total Rounds:</strong> 3</div>
+                    <div class="detail-item"><strong>Duration:</strong> 1 Day</div>
+                </div>
+
+                <div class="rounds">
+                    <div class="round">
+                        <div class="round-title">Round 1: Case Investigation</div>
+                        <div class="round-description">
+                            Study a dossier of documents and deliver a short oral report identifying the main ethical conflict.
+                        </div>
+                    </div>
+                    <div class="round">
+                        <div class="round-title">Round 2: Panel Defense</div>
+                        <div class="round-description">
+                            Defend your stance before judges, responding to probing questions to show depth of reasoning and respectful dialogue.
+                        </div>
+                    </div>
+                    <div class="round">
+                        <div class="round-title">Round 3: Written Exposé</div>
+                        <div class="round-description">
+                            Write a concise investigative article connecting facts, philosophical insights, and your final moral conclusion.
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" style="margin-top: 2rem; width: 100%;" onclick="openRegistration('anveshana')">Register for Anveshana</button>
+            </div>
+    </div>
+        </section>
+        <div class="section-divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon">❖</span>
+        <span class="divider-line"></span>
+    </div>
+    <section id="leaderboard">
+        <h2 class="section-title">Live Leaderboard</h2>
+        <p class="section-subtitle">Track your team's journey to wisdom</p>
+
+        <div class="leaderboard-container">
+            <div class="event-tabs">
+                <button class="tab-btn active" onclick="switchLeaderboard('modern-monk', this)">The Modern Monk</button>
+                <button class="tab-btn" onclick="switchLeaderboard('anveshana', this)">Anveshana</button>
+            </div>
+
+            <div id="leaderboard-content"></div>
+        </div>
+    </section>
+    <div class="section-divider">
+    <span class="divider-line"></span>
+    <span class="divider-icon">❖</span>
+    <span class="divider-line"></span>
+    </div>
+    <section id="register">
+        <h2 class="section-title">Ready to Begin?</h2>
+        <p class="section-subtitle">Join us at TATVA and discover how timeless philosophy can transform your approach</p>
+
+        <div class="registration-form">
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label>Select Event *</label>
+                    <select id="eventSelect" required>
+                        <option value="">Choose an event</option>
+                        <option value="modern-monk">The Modern Monk</option>
+                        <option value="anveshana">Anveshana</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Team Name *</label>
+                    <input type="text" id="teamName" required placeholder="Enter your team name">
+                </div>
+
+                <div class="form-group">
+                    <label>College Name *</label>
+                    <input type="text" id="collegeName" required placeholder="Enter your college name">
+                </div>
+
+                <div class="form-group">
+                    <label>Team Leader Name *</label>
+                    <input type="text" id="leaderName" required placeholder="Enter team leader's name">
+                </div>
+
+                <div class="form-group">
+                    <label>Team Leader Email *</label>
+                    <input type="email" id="leaderEmail" required placeholder="Enter team leader's email">
+                </div>
+
+                <div class="form-group">
+                    <label>Team Leader Phone *</label>
+                    <input type="tel" id="leaderPhone" required placeholder="Enter team leader's phone">
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Team Members (2-4) *</label>
+                    <select id="teamSize" required onchange="generateParticipantFields()">
+                        <option value="">Select team size</option>
+                        <option value="2">2 Members</option>
+                        <option value="3">3 Members</option>
+                        <option value="4">4 Members</option>
+                    </select>
+                </div>
+
+                <div id="participantsContainer" class="participants-section" style="display: none;"></div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">Complete Registration</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div style="text-align: center;">
+                <div style="font-size: 4rem; margin-bottom: 1rem;">🎉</div>
+                <h2 style="color: #3E2723; margin-bottom: 1rem;">Registration Successful!</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 1rem; color: #4E342E;">Your registration code:</p>
+                <div id="registrationCode" style="font-size: 2rem; font-weight: bold; color: #6D4C41; background: rgba(255,255,255,0.5); padding: 1rem; border-radius: 10px; margin-bottom: 2rem;"></div>
+                <p style="color: #5D4037; margin-bottom: 2rem;">Please save this code. You can use it to track your team's progress on the leaderboard.</p>
+                <button class="btn btn-primary" onclick="closeModal()">View Leaderboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
